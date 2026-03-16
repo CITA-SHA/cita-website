@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CiTA ARCHITECTURE 思达建筑设计</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:#1a1a1a;line-height:1.6}
+        header{position:fixed;width:100%;top:0;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);border-bottom:1px solid #eee;z-index:1000}
+        nav{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 5%;max-width:1400px;margin:0 auto}
+        .logo{font-size:1.1rem;font-weight:400;letter-spacing:0.15em}
+        .hero{height:100vh;background:linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+        .hero h1{font-size:3rem;font-weight:300;letter-spacing:0.2em;margin-bottom:1rem}
+        .hero p{font-size:1.125rem;font-weight:300;letter-spacing:0.1em;opacity:0.9}
+        .projects{padding:6rem 5%;max-width:1400px;margin:0 auto}
+        .section-title{text-align:center;font-size:1.75rem;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:4rem;color:#333}
+        .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:2rem}
+        .project-card{position:relative;aspect-ratio:4/3;background:#e5e5e5;overflow:hidden;cursor:pointer}
+        .project-card img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s}
+        .project-card:hover img{transform:scale(1.05)}
+        .project-info{position:absolute;bottom:0;left:0;right:0;padding:2rem;background:linear-gradient(transparent,rgba(0,0,0,0.7));color:#fff;transform:translateY(20px);opacity:0;transition:all 0.3s}
+        .project-card:hover .project-info{transform:translateY(0);opacity:1}
+        .project-info h3{font-size:1.5rem;font-weight:400;margin-bottom:0.5rem;letter-spacing:0.05em}
+        .project-info p{font-size:0.875rem;opacity:0.8}
+        .about{padding:6rem 5%;background:#fff;text-align:center}
+        .about-content{max-width:700px;margin:0 auto}
+        .about h2{font-size:1.75rem;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:2rem;color:#333}
+        .about p{font-size:1.125rem;line-height:2;color:#555;margin-bottom:1.5rem}
+        .contact{padding:6rem 5%;background:#1a1a1a;color:#fff;text-align:center}
+        .contact h2{font-size:1.75rem;font-weight:300;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:3rem}
+        .contact-info{display:flex;justify-content:center;gap:4rem;flex-wrap:wrap;font-size:0.875rem;letter-spacing:0.05em;opacity:0.8}
+        @media(max-width:768px){.hero h1{font-size:2rem}.project-grid{grid-template-columns:1fr}.contact-info{flex-direction:column;gap:1.5rem}}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CiTA ARCHITECTURE</div>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <div>
+            <h1>思达建筑设计</h1>
+            <p>空间叙事 · 光影织构</p>
+        </div>
+    </section>
+    
+    <section class="projects">
+        <h2 class="section-title">Selected Works</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="项目1">
+                <div class="project-info">
+                    <h3>山水之间</h3>
+                    <p>住宅 / 2023 / 杭州</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800" alt="项目2">
+                <div class="project-info">
+                    <h3>城市客厅</h3>
+                    <p>商业 / 2022 / 上海</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=800" alt="项目3">
+                <div class="project-info">
+                    <h3>光影书院</h3>
+                    <p>文化 / 2023 / 苏州</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="about">
+        <div class="about-content">
+            <h2>About CiTA</h2>
+            <p>CiTA ARCHITECTURE 思达建筑设计成立于2015年，专注于高端住宅、商业空间及文化建筑设计。我们相信建筑不仅是空间的营造，更是生活方式的诠释。</p>
+            <p>通过光影、材质与空间的对话，我们致力于创造既符合当代审美又具有持久价值的建筑作品。</p>
+        </div>
+    </section>
+    
+    <section class="contact">
+        <h2>Contact</h2>
+        <div class="contact-info">
+            <div>上海市徐汇区xxx路xxx号</div>
+            <div>contact@cita-arch.com</div>
+            <div>+86 21 xxxx xxxx</div>
+        </div>
+    </section>
+</body>
+</html>
